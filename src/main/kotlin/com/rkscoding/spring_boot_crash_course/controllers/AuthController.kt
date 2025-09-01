@@ -1,7 +1,6 @@
 package com.rkscoding.spring_boot_crash_course.controllers
 
 import com.rkscoding.spring_boot_crash_course.security.AuthService
-import io.jsonwebtoken.security.Password
 import jakarta.validation.Valid
 import jakarta.validation.constraints.Email
 import jakarta.validation.constraints.Pattern

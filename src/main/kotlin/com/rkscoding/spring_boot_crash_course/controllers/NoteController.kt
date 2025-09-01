@@ -3,7 +3,6 @@ package com.rkscoding.spring_boot_crash_course.controllers
 import com.rkscoding.spring_boot_crash_course.controllers.responseMapper.toResponse
 import com.rkscoding.spring_boot_crash_course.database.model.Note
 import com.rkscoding.spring_boot_crash_course.database.repository.NoteRepository
-import jakarta.annotation.Nonnull
 import jakarta.validation.Valid
 import jakarta.validation.constraints.NotBlank
 import org.bson.types.ObjectId
